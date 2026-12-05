@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shubham Patil — Bio-data</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span>Shubham Patil</span>
+      </a>
+
+      <nav class="nav-group" aria-label="Primary navigation">
+        <span class="nav-indicator" aria-hidden="true"></span>
+        <a href="index.html" class="nav-link">Overview</a>
+        <a href="resume.html" class="nav-link">Resume</a>
+        <a href="biodata.html" class="nav-link is-active">Bio-data</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="printBtn" title="Print current page" aria-label="Print current page">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" title="Toggle color theme" aria-label="Toggle color theme">
+          <svg id="themeIconMoon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <svg id="themeIconSun" viewBox="0 0 24 24" aria-hidden="true" style="display:none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section id="page-biodata" class="page-view is-active" aria-labelledby="biodata-heading">
+        <div class="bio-header">
+          <div class="bio-header-text">
+            <p class="eyebrow">02 / Bio-data</p>
+            <h1 class="page-title" id="biodata-heading">Bio-data</h1>
+            <p class="page-lead">
+              Personal particulars and academic record for Shubham Patil, undergraduate student in
+              Computer Science Engineering at Bangalore Institute of Technology.
+            </p>
+          </div>
+          <figure class="bio-photo-frame">
+            <img src="img/photo.jpg" alt="Portrait of Shubham Patil" class="bio-photo" />
+          </figure>
+        </div>
+
+        <div class="bio-notice" role="note">
+          <span>Bracketed fields like <span class="placeholder-tag">[DD Month YYYY]</span> were not in your resume — replace them in <code>biodata.html</code> before hosting.</span>
+        </div>
+
+        <!-- Personal Details -->
+        <div class="section">
+          <div class="section-header">
+            <h2 class="section-title">Personal Particulars</h2>
+          </div>
+
+          <dl class="bio-dl">
+            <dt>Full Name</dt>
+            <dd>Shubham Sanjay Patil</dd>
+
+            <dt>Date of Birth</dt>
+            <dd><span class="placeholder-tag">12 June 2006</span></dd>
+
+            <dt>Father's Name</dt>
+            <dd><span class="placeholder-tag">Sanjay Pandurang Patil</span></dd>
+
+            <dt>Gender</dt>
+            <dd><span class="placeholder-tag">Male</span></dd>
+
+            <dt>Nationality</dt>
+            <dd><span class="placeholder-tag">Indian</span></dd>
+
+            <dt>Languages Known</dt>
+            <dd><span class="placeholder-tag">Marathi,Hindi,English</span></dd>
+
+            <dt>Current Location</dt>
+            <dd>Bengaluru, Karnataka, India</dd>
+
+            <dt>Permanent Address</dt>
+            <dd><span class="placeholder-tag">Kolhapur, Maharashtra.</span></dd>
+
+            <dt>Phone</dt>
+            <dd>
+              <button type="button" class="copy-trigger" data-copy="7823839282" style="text-decoration: underline; text-underline-offset: 3px;">7823839282</button>
+            </dd>
+
+            <dt>Email</dt>
+            <dd>
+              <button type="button" class="copy-trigger" data-copy="shubhamspatil2006@gmail.com" style="text-decoration: underline; text-underline-offset: 3px;">shubhamspatil2006@gmail.com</button>
+            </dd>
+
+            <dt>GitHub</dt>
+            <dd><a href="https://github.com/shubham1-max" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; text-underline-offset: 3px;">github.com/shubham1-max</a></dd>
+
+            <dt>LinkedIn</dt>
+            <dd><a href="https://www.linkedin.com/in/shubham-patil-a24814334/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; text-underline-offset: 3px;">linkedin.com/in/shubham-patil-a24814334</a></dd>
+          </dl>
+        </div>
+
+        <!-- Academic Qualification Table -->
+        <div class="section">
+          <div class="section-header">
+            <h2 class="section-title">Academic Qualifications</h2>
+          </div>
+
+          <div class="table-wrap">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th scope="col">Qualification</th>
+                  <th scope="col">Institution</th>
+                  <th scope="col">Year</th>
+                  <th scope="col" class="num">Score</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>B.E. in Computer Science</td>
+                  <td>Bangalore Institute of Technology, Bangalore</td>
+                  <td>Expected May 2028</td>
+                  <td class="num">8.91 CGPA</td>
+                </tr>
+                <tr>
+                  <td>Higher Secondary Education</td>
+                  <td>Dnyan Vidnyan Junior College, Maharashtra</td>
+                  <td>May 2024</td>
+                  <td class="num">77%</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Technical Focus & Activities -->
+        <div class="section">
+          <div class="section-header">
+            <h2 class="section-title">Areas of Focus</h2>
+          </div>
+
+          <dl class="bio-dl">
+            <dt>Primary Stack</dt>
+            <dd>React.js, Node.js, Express, MongoDB, TypeScript, JavaScript, Oracle SQL</dd>
+
+            <dt>Core Subjects</dt>
+            <dd>Data Structures &amp; Algorithms (DSA), OOPs, Operating Systems, DBMS</dd>
+
+            <dt>Extracurricular</dt>
+            <dd>Core-member at Oscode Technical Club (workshops &amp; Ideathon); SAP Hackathon Regional Round; Grand Finalist at CodeCrafter 2026</dd>
+          </dl>
+        </div>
+
+        <!-- Declaration -->
+        <div class="section">
+          <div class="section-header">
+            <h2 class="section-title">Declaration</h2>
+          </div>
+
+          <div class="declaration-box">
+            <p class="declaration-text">
+              I hereby declare that the information furnished above is true and accurate to the
+              best of my knowledge and belief.
+            </p>
+            <div class="declaration-meta">
+              <div class="declaration-left">
+                <span>Place: Bengaluru, India</span>
+                <span>Date: <span class="placeholder-tag">[Date]</span></span>
+              </div>
+              <div class="signature-block">
+                <p class="signature-name">Shubham Patil</p>
+                <p class="signature-label">Signature</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Shubham Patil</span>
+      <span class="footer-mono">Made With:  HTML5 · CSS3 · jQuery · JavaScript</span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
